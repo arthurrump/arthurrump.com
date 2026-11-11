@@ -17,3 +17,4 @@ Links:
 Slides:
 
 - [As presented at the FMT Colloquium on 2026-10-22]({static}/koli2026/slides/fmt-colloquium.html)
+- [As presented at Koli Calling '26 on 2026-11-08]({static}/koli2026/slides)
