@@ -4,9 +4,9 @@ title: De Kameleon
 
 Legenda:
 
-- 🌻: Zonnebloemserie II (1 t/m 57) ([lijst van drukken](https://www.geocities.ws/schippersvdkameleon/zonnebloemII.html))
-- K: K serie, klassieke uitgaves ([lijst van drukken](https://www.geocities.ws/schippersvdkameleon/klassiekeserie.html))
-- KK: gemoderniseerde hertaling ([lijst van drukken](https://www.geocities.ws/schippersvdkameleon/kameleonserie.html))
+- 🌻: Zonnebloemserie II (1 t/m 57)
+- K: K serie, klassieke uitgaves
+- KK: gemoderniseerde hertaling (Kameleonserie)
 - _\*: incompleet en/of zwaar beschadigd
 
 | Titel | Jaar |   |
