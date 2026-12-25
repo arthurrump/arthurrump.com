@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../src/index.css"],
+  "sourcesContent": ["html, body {\n  margin: 0;\n  padding: 0;\n}\n\n@media (prefers-color-scheme: dark) {\n  body {\n    background-color: #1e1e1e;\n  }\n}\n\nmain {\n  position: relative;\n  height: 100vh;\n}\n\ncanvas, #handwriting {\n  display: block;\n\n  position: absolute;\n  top: 50%;\n  left: 50%;\n  transform: translate(-50%, -50%);\n}\n\ncanvas {\n  box-shadow: 0 10px 16px 0 rgba(0,0,0,0.2), 0 6px 20px 0 rgba(0,0,0,0.19);\n}\n\n#handwriting svg {\n  z-index: 10;\n}\n\n@keyframes draw {\n  100% {\n    stroke-dashoffset: 0;\n  }\n}\n\n@font-face {\n  font-family: \"Roboto\";\n  src: url(\"resc/Roboto/Roboto-Regular.ttf\");\n}\n\n@font-face {\n  font-family: \"Source Serif\";\n  src: url(\"resc/Source_Serif_4/SourceSerif4-Regular.ttf\");\n}\n"],
+  "mappings": "AAAA,KAAM,KAAN,OACU,EADV,QAEW,CACX,CAEA,OAAO,qBAAuB,MAC5B,KACE,iBAAkB,OACpB,CACF,CAEA,KACE,SAAU,SACV,OAAQ,KACV,CAEA,OAAQ,CAAC,YACP,QAAS,MAET,SAAU,SACV,IAAK,IACL,KAAM,IACN,UAAW,UAAU,IAAI,CAAE,KAC7B,CAEA,OACE,WAAY,EAAE,KAAK,KAAO,KAAe,CAAE,EAAE,IAAI,KAAO,SAC1D,CAEA,CAbS,YAaI,IACX,QAAS,EACX,CAEA,WAAW,KACT,GACE,kBAAmB,CACrB,CACF,CAEA,WACE,YAAa,OACb,IAAK,oCACP,CAEA,WACE,YAAa,eACb,IAAK,0CACP",
+  "names": []
+}
